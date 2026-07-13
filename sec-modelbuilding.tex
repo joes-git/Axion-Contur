@@ -1,0 +1,69 @@
+\section{Model Building Setup}
+\label{sec:models}
+A scenario where leading-order couplings to tops and/or gluons appear at high energies naturally arises in models where the ALP is a composite pseudo-Nambu--Goldstone boson (pNGB), associated with the spontaneous breaking of a global symmetry in a strongly coupled sector. These models, inspired by composite Higgs frameworks or extra-dimensional theories, often incorporate partial compositeness, whereby SM fermions couple linearly to operators in the strong sector.
+
+If the top quark is mostly elementary or neutral under the global symmetry responsible for the ALP, the tree-level coupling $\cto$ vanishes. However, a non-zero gluonic coupling $\cgo$ can still be present through anomaly-like interactions or loops of heavy coloured states. In this case, radiative corrections involving loops with gluons and a top, such as in the right panel of Fig.~\ref{fig:alp-loops},  generate an effective $\cteff$ at low energies, as shown in Eq.~\eqref{eq:ctcgsimple}.
+
+Conversely, if the top quark is strongly mixed with composite fermions charged under the ALP symmetry, a tree-level coupling $\cto \neq 0$ is naturally induced. In this regime, $\cgo$ may be absent at tree level, either because the heavy coloured fermions that mediate it are integrated out or are neutral under the relevant symmetries. Nevertheless, loop corrections involving the top quark induce an effective coupling to gluons, modifying $\cgeff$ as shown in Eq.~\eqref{eq:cgctsimple}.
+
+These two limiting cases illustrate how collider observables can help disentangle the ultraviolet structure of ALP interactions, shedding light on the symmetry assignments and compositeness of SM fields. We stress that the mapping between bare and effective couplings depends logarithmically on the UV cutoff. For instance, taking $\Lambda = 10$~TeV as in our plots, the correction is modest in absolute terms but can significantly affect small couplings. In particular, a positive $\cto$ can result in a negative $\cteff$ when the loop-induced shift is dominant.
+
+\subsection{An Explicit Example: the \texorpdfstring{SO(6)/SO(5)}{} Composite Higgs Model}
+
+To provide a concrete illustration of the possible UV origin of the effective couplings studied in this work, we consider an explicit model in which an ALP emerges from a well-motivated extension of the Standard Model. In particular, we focus on a class of composite Higgs models where both the Higgs boson and the ALP arise as pNGBs associated with the spontaneous breaking of a global symmetry in a strongly coupled sector. These scenarios not only naturally explain the lightness of the Higgs and ALP, but also generate the couplings of the ALP to Standard Model fields through well-defined mechanisms such as partial compositeness and anomaly matching. Among these, the next-to-minimal composite Higgs model based on the coset $SO(6)/SO(5)$ provides a minimal and predictive framework, which we now describe in more detail.
+
+In the next-to-minimal composite Higgs model based on the coset $SO(6)/SO(5)$~\cite{Gripaios:2009pe, Contino:2011np, Ferretti:2013kya, Sanz:2015sua}, the Higgs doublet arises as a pNGB from the spontaneous breaking of a global $SO(6)$ symmetry. This coset structure also predicts a real singlet scalar $a$, which is CP-odd and thus a natural ALP candidate. The field \( a \) couples to SM fields through both anomaly-induced and loop-generated interactions. Of particular interest are its couplings to gluons and to top quarks, which arise from three main sources: an anomaly-induced Wess–Zumino–Witten (WZW) term stemming from a mixed \( SO(6)^2 \times SU(3)_C \) anomaly in the UV strong sector; loop diagrams involving the top quark, generated via partial compositeness; and loop contributions from heavy top partners, i.e. composite fermions charged under QCD and the ALP symmetry.
+
+The effective Lagrangian for the couplings of $a$ to top quarks and gluons is:
+\begin{align}
+\mathcal{L}_{\text{eff}} \supset 
+& - i\, \frac{c_t}{f_a}\, a\, \bar{t} \gamma_5 t \label{eq:eta-top-coupling} \\
+& + \frac{\alpha_s}{8\pi f_a}\, a\, G^a_{\mu\nu} \tilde{G}^{a\,\mu\nu} \left( c_{\text{WZW}} + c_{\text{top}} + c_{\text{partners}} \right), \label{eq:eta-gluon-coupling}
+\end{align}
+where \(c_t\) parametrizes the pseudo-scalar Yukawa coupling to the top quark, typically of order \(m_t / f\) and determined by the mixing strength and group embedding of the top.
+
+The gluon coupling receives three contributions:
+\begin{align}
+c_{\text{WZW}} &= \text{Anomaly coefficient from the UV strong sector}, \\
+c_{\text{top}} &= \sum_f \kappa_f\, A_{1/2}^a(\tau_f) \quad \text{(top loops)}, \\
+c_{\text{partners}} &= \sum_F \kappa_F\, A_{1/2}^a(\tau_F) \quad \text{(top partner loops)},
+\end{align}
+where $\tau_f = 4 m_f^2 / m_a^2$ and $A_{1/2}^a(\tau)$ is the standard pseudoscalar loop function, see App.~\ref{sec:appendix}, Eq.~(\ref{eq:A12}). In the limit \(\tau \gg 1\), i.e. when the fermion in the loop is much heavier than the ALP, the function simplifies to \(A_{1/2}^a(\tau) \to 2\).
+
+The anomaly-induced contribution $c_{\text{WZW}}$ depends on the fermionic content of the strong sector. If the UV completion contains $N_\Psi$ Dirac fermions $\Psi$ in the fundamental of both $SO(6)$ and $SU(3)_C$, each with $a$-charge normalized to 1, then each contributes $c_{\text{WZW}}^{(i)} = 2 T(R) Q_a = 2 \cdot \frac{1}{2} \cdot 1 = 1,$
+yielding a total anomaly coefficient
+\begin{equation}
+c_{\text{WZW}} = \sum_{i=1}^{N_\Psi} c_{\text{WZW}}^{(i)} = N_\Psi.
+\end{equation}
+Typical values in composite Higgs UV completions are \(c_{\text{WZW}} \sim \mathcal{O}(1\text{--}10)\)~\cite{Ferretti:2013kya}.
+
+Loop-induced contributions $c_{\text{top}}$ and $c_{\text{partners}}$ depend on the details of the top embedding and top partner spectrum. For example, if the top is embedded in the $\mathbf{6}$ of $SO(6)$, $c_t$ can be non-zero at leading order, contributing both to direct top couplings and to gluon couplings via loops. Top partner contributions can be important if the partners are not too heavy and couple significantly to the ALP. The contribution from top partners, encoded in \( c_{\text{partners}} \), depends on the spectrum and couplings of the heavy composite fermions charged under QCD and the global symmetry associated with the ALP. In models where the top partners have masses \( M_T \sim 1.5\text{--}2.5\ \mathrm{TeV} \) and sizable pseudo-scalar couplings to the ALP, the loop-induced contribution can be significant. Assuming a typical coupling \( \kappa_T \sim \mathcal{O}(1) \) and \( m_a \ll M_T \), the loop function approaches \( A_{1/2}^a(\tau_T) \to 2 \), yielding
+\[
+c_{\text{partners}} \sim 2 \kappa_T \sim \mathcal{O}(1\text{--}2).
+\]
+These contributions can partially cancel or enhance the top loop or anomaly terms in Eq.~\eqref{eq:eta-gluon-coupling}, and are thus an important ingredient in determining the low-energy phenomenology of ALP couplings to gluons.
+
+In summary, typical values in UV-complete composite Higgs models yield \( \cto \sim 1 \) and \( \cgo \sim 1\text{--}10 \), depending on the strength of top compositeness and the number of colored fermions generating the mixed anomaly.
+
+\subsection{Other effects from UV dynamics}
+
+Since in our setup the ALP is a light pNGB that remains in the low-energy spectrum,
+its exchange cannot be integrated out at the scale $\Lambda=10\,$TeV. Possible
+four-fermion amplitudes therefore appear through off--shell ALP propagation, with a
+non-local structure $\sim (c_f c_{f'}/f_a^2)\, p^2/(p^2-m_a^2)$ rather than through
+local operators suppressed by $1/\Lambda^2$. Moreover, the ALP couples to fermions
+proportionally to their masses, so flavour-conserving 4-fermion operators involving light
+quarks or leptons  are extremely suppressed, making existing bounds on such
+operators non-competitive with the high-energy LHC constraints discussed here.  
+
+Additional contact interactions at $\Lambda$ may arise from integrating out heavier
+states in the UV completion. However, in well-motivated pNGB scenarios the ALP is the
+only light state, while the next resonances (fermionic or vector) typically lie at the
+strong-coupling scale $4\pi f_a$. This spectral hierarchy is required in composite
+Higgs models, where the Higgs is light but vector resonances are pushed to $\gtrsim 4\pi v$
+to satisfy precision constraints. In this regime, any extra  operators appear
+with suppressions  and are parametrically smaller than the explicit,
+momentum-dependent ALP exchange included in our analysis. Under these assumptions, UV-induced
+contact interactions do not affect the limits presented in this work.
+
+

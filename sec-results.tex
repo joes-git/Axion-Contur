@@ -1,0 +1,308 @@
+\section{LHC Constraints on ALP Couplings}
+\label{sec-results}
+
+In this section, we present the phenomenological implications of the ALP couplings introduced in the previous sections.
+We explore the sensitivity of current LHC measurements to the effective ALP interactions with gluons and top quarks, taking into account the loop-induced modifications discussed in Section~\ref{sec:theory}.
+By confronting our effective theory with experimental data using the \contur framework, we derive bounds on the relevant Wilson coefficients, and identify regions of the parameter space where new physics effects could still be present.
+In particular, we focus on the interplay between the effective couplings \( \cgeff \) and \( \cteff \), defined in Eqs.\ (\ref{eq:cgctsimple}) and (\ref{eq:cteff}), and the role of radiative corrections in shaping the phenomenological constraints.
+
+It is worth clarifying at this stage the role of off-shell ALP production, as this can otherwise lead to confusion. In
+several of the channels considered below, the ALP enters as a virtual mediator exchanged in the
+partonic subprocess (either in the $s$- or $t$-channel). In this regime the ALP propagator is dominated by the $p^2$ dependence of the virtual momentum flowing through the diagram, while the contributions from the ALP mass and width are negligible. As a consequence, the cross section depends solely on the effective couplings at the relevant scale, and not on the branching ratios of the ALP. By contrast, when the ALP is heavy and produced on-shell as a final state particle, its decay pattern would matter.  
+
+These off-shell processes are suppressed in renormalizable theories but in the EFT for the ALP they are sizeable and allow us to probe ALP-mediated processes, as first discussed in Ref.~\cite{Gavela:2019cmq}. An important subtlety is that these couplings are momentum dependent, since loop
+corrections induce running with $p^2$, and this is consistently included in our expressions (see Sec.~\ref{sec:theory}).
+
+For those processes in which an on-shell ALP is produced, it (or its decay products) are assumed to be
+undetected, as discussed in Section~\ref{sec:alpfermions}.
+
+\subsection{Effective couplings}
+
+Figure~\ref{fig:contur_top1} shows the constraints in the plane of the effective ALP couplings to gluons (\cgeff) and to top
+quarks (\cteff), obtained using the \contur framework.
+The analysis assumes a fixed ALP mass of $m_a = 1~\mathrm{GeV}$, although masses below {\cal O}(100) GeV would lead to the same
+results, under the assumption that the ALP either remains collider-stable or decays to invisible particles.
+
+Figure~\ref{fig:contur_top1a} presents the exclusion regions derived from current LHC measurements, with $1\sigma$ and $2\sigma$
+confidence levels shown for a SM background hypothesis. Also shown is the expected $2\sigma$ limit
+(obtained if the measurement had agreed exactly with the SM), as well as an estimate of the similarly expected $2\sigma$
+exclusion for the High-Luminosity LHC (HL-LHC)
+\footnote{This is based on simple luminosity scaling, which is likely to be pessimistic, see for example~\cite{Belvedere:2024wzg}.}. 
+
+Figure~\ref{fig:contur_top1c} identifies the most sensitive signal at each point in parameter space, revealing the complementarity of different
+final states.
+It can be seen that $\ell + \ETmiss + \text{jet}$, which is a final state produced by semileptonic \ttbar events,
+dominates most of the plane where $\cteff \gtrapprox 1$, with the jet measurements dominating for most of the region of smaller \cteff.
+Other measurements also contribute, as will be discussed further below. 
+This demonstrates the ability of LHC measurements to probe different signatures across the ALP parameter space,
+with current data already placing significant constraints and HL-LHC prospects extending sensitivity further.
+
+For this scan, the effective couplings \cteff and \cgeff are treated as free parameters, which are related to the bare parameters
+\cto and \cgo by Eqs.~(\ref{eq:cgctsimple}) and (\ref{eq:ctcgsimple}). 
+The relations in Eqs.~(\ref{eq:ggctsimple})-(\ref{eq:zzctsimple}) also imply non-zero couplings to photons and $Z$-bosons,
+which are calculated in this case from \cgeff and \cteff, via the bare coupling relations. The mapping between
+the (\cteff, \cgeff) plane and the (\cto, \cgo) planes is indicated by the superimposed coloured grid lines for $\Lambda = 10$~TeV.
+
+\begin{figure}[tbph]
+    \centering
+    
+    \begin{subfigure}[t]{0.65\linewidth}
+        \includegraphics[width=\linewidth]{Figures/cagg_eff_ct_eff/combinedOverlay_CLs.pdf}
+        \caption{\label{fig:contur_top1a}}
+    \end{subfigure}
+
+    \begin{subfigure}[t]{\linewidth}
+        \includegraphics[width=\linewidth]{Figures/cagg_eff_ct_eff/legend.png}
+        \caption{\label{fig:contur_top1b}}
+    \end{subfigure}
+
+    \begin{subfigure}[t]{0.53\linewidth}
+        \hspace{-1.0cm}
+        \includegraphics[width=\linewidth]{Figures/cagg_eff_ct_eff/dominantPools.pdf}
+        \caption{\label{fig:contur_top1c}}
+    \end{subfigure}
+
+    
+    \begin{subfigure}[t]{\linewidth}
+        \input{Figures/cagg_eff_ct_eff/dominantPoolsLegend}
+        \caption{\label{fig:contur_top1d}}
+    \end{subfigure}
+    
+    \caption{Exclusions in the \cgeff--\cteff parameter space using \contur. %assuming $f_a = 1$~TeV and $m_a = 1$~GeV. 
+      (a) Grid of the overall exclusion at each point and interpolated contours. (b) Constant bare coupling values of overlaid grid lines. (c) Which measurement pool contributes most to the overall exclusion at each grid point. Overlaid grid lines and interpolated contours as defined in (a). (d) Legend of dominant analyses.}
+    \label{fig:contur_top1}
+\end{figure}
+
+
+\subsection{Bare couplings}
+
+In Fig.~\ref{fig:contur_top2}, \cto and \cgo are treated as free parameters, with the effective couplings calculated
+according to Eqs.~(\ref{eq:cgctsimple})-(\ref{eq:wwctsimple}) and (\ref{eq:ctcgsimple}). This is a slightly more model-dependent approach than
+constraining the effective parameters, but under our assumptions that \cto and \cgo are the only non-zero tree-level couplings, it is more
+natural to discuss in these terms.
+
+\begin{figure}[tbph]
+   \centering
+
+   \begin{subfigure}[t]{0.65\linewidth}
+        \includegraphics[width=\linewidth]{Figures/cG_0_ct_0/combinedOverlay_CLs.pdf}
+        \caption{\label{fig:contur_top2a}}
+    \end{subfigure}
+
+    \begin{subfigure}[t]{0.53\linewidth}
+        \hspace{-1.0cm}
+        \includegraphics[width=\linewidth]{Figures/cG_0_ct_0/dominantPools.pdf}
+        \caption{\label{fig:contur_top2b}}
+    \end{subfigure}
+   
+   \caption{Exclusions in the \cgo - \cto parameter space using \contur, assuming $\Lambda=10$~TeV.
+     The legend for the dominant analysis at each point is as in Fig.~\ref{fig:contur_top1}.}
+   \label{fig:contur_top2}
+\end{figure}
+
+When evaluting exclusions, \contur groups measurements into ``pools'', based upon
+beam energy, experiment (generally ATLAS or CMS) and final state, such that there are no statistical
+correlations (that is, no shared events) between different pools~\cite{Butterworth:2016sqg}.
+For a given parameter point, only the most exclusionary measurement from each pool is then used, with the others discarded
+to avoid double-counting. The independent exclusions from each pool are then combined as independent likelihoods and the
+overall, combined exclusion is evaluated.
+To look in more detail at where the sensitivity to the ALP comes from, we can look at the exclusion from
+relevant example pools individually.
+
+In Fig.~\ref{fig:dijetexc} we show the exclusion coming from the pool containing ATLAS 13~TeV dijet measurements.
+In this case, despite the contribution to \cgeff generated by a non-zero \cto, the exclusion does not strongly depend on \cto;
+the dependence is manifest as a small gradient in the exclusion bands, with the exclusion being slightly stronger when \cto and \cgo
+have opposite signs,
+since then a non-zero \cto will have a constructive impact on \cgeff according to Eq.~(\ref{eq:cgctsimple}),
+leading to to an increased cross section for ALP-mediated dijet production.
+The dijet measurements exclude values of $|\cgo| \gtrapprox 0.5$ for $\cto=0$. Fig.~\ref{fig:dijethist}
+shows an example of one of the measurements providing exclusion at an example parameter point ($\cgo = 0.7, \cto = 0$).
+The deviation from the SM that would have been seen if these values were realised in nature is clearly seen at high jet
+transverse momentum ($\pt$). 
+
+% First page of figures
+\begin{figure}[tbp]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[height=5.5cm,keepaspectratio]{Figures/cG_0_ct_0/heatmap_histo_pairs/ATLAS_13_JETS/ATLAS_13_JETSOverlay.pdf}
+        \caption{\label{fig:dijetexc}}
+    \end{subfigure}%
+    \hfill
+    % \hspace{-0.05\textwidth}%  <-- negative space to pull them closer
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \raisebox{0.2cm}{
+        \includegraphics[height=5.5cm,keepaspectratio]{Figures/cG_0_ct_0/heatmap_histo_pairs/ATLAS_13_JETS/d01-x01-y01.pdf}
+        }
+        \caption{\label{fig:dijethist}}
+    \end{subfigure}
+    \caption{
+          (a) Exclusions from ATLAS measurements in the dijet final state~\cite{ATLAS:2015xtc,ATLAS:2017ble}.
+          (b) Exclusionary histogram from Ref.~\cite{ATLAS:2017ble}, where \cgo=0.7, \cto=0\label{fig:dijet}.
+          The lower inset shows the difference between data, SM~\cite{Altakach:2020ugg} and SM+BSM, in terms of the standard deviation of the data.
+          }
+\end{figure}
+
+In Fig.~\ref{fig:cmstlexc} we show the exclusion coming from the pool containing CMS 13~TeV measurements
+of the $\ell$+\MET{}+jet final state. This final state includes $W$+jet processes and \ttbar processes with
+one top decaying hadronically and the other leptonically. This is the most powerful channel for excluding
+ALP processes when $|\cto| \gtrapprox 2$ for most values of \cgo, as can be seen in Fig.~\ref{fig:contur_top2}.
+Even when $\cto = 0$, this channel provides some sensitivity if \cgo is large enough, due to the
+induced \cteff.
+Fig.~\ref{fig:cmstlhist} shows an example of one of the measurements providing exclusion at an example parameter point
+($\cgo = 0, \cto = 12$) - in this case the hadronic top \pt. The SM does not describe this distribution
+particuarly well (the $p$ value is 0.09 if the theory uncertainties are assumed uncorrelated) but the ALP contribution
+would take it event further away from the data, to the point where $p < 0.05$. 
+
+\begin{figure}[tbp]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[height=5.5cm,keepaspectratio]{Figures/cG_0_ct_0/heatmap_histo_pairs/CMS_13_LMETJET/CMS_13_LMETJETOverlay.pdf}
+        \caption{\label{fig:cmstlexc}}
+    \end{subfigure}%
+    \hfill
+    % \hspace{-0.05\textwidth}%  <-- negative space to pull them closer
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \raisebox{0.2cm}{
+        \includegraphics[height=5.5cm,keepaspectratio]{Figures/cG_0_ct_0/heatmap_histo_pairs/CMS_13_LMETJET/d159-x01-y01.pdf}
+        }
+        \caption{\label{fig:cmstlhist}}
+    \end{subfigure}
+    \caption{(a) Exclusions from CMS measurements in final states with a lepton, jets and missing energy~\cite{CMS:2021vhb,CMS:2016oae,CMS:2018tdx,CMS:2018htd}. (b) Exclusionary histogram from Ref.~\cite{CMS:2021vhb}, where \cgo=0, \cto=12.0\label{fig:cmstl}.
+        The lower inset shows the difference between data, SM~\cite{Alwall:2014hca,Sjostrand:2014zea} and SM+BSM, in terms of the standard deviation of the data.}
+\end{figure}
+
+The other \ttbar signatures -- fully leptonic and fully hadronic -- also give strong exclusions, as shown in
+Fig.~\ref{fig:ttll} and Fig.~\ref{fig:tthh} respectively, along with examples of the measurements provide the
+sensitivity.
+
+\begin{figure}[tbp]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[height=5.5cm,keepaspectratio]{Figures/cG_0_ct_0/heatmap_histo_pairs/ATLAS_13_L1L2METJET/ATLAS_13_L1L2METJETOverlay.pdf}
+        \caption{\label{fig:8a}}
+    \end{subfigure}%
+    \hfill
+    % \hspace{-0.05\textwidth}%  <-- negative space to pull them closer
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \raisebox{0.2cm}{
+        \includegraphics[height=5.5cm,keepaspectratio]{Figures/cG_0_ct_0/heatmap_histo_pairs/ATLAS_13_L1L2METJET/d15-x01-y01.pdf}
+        }
+        \caption{\label{fig:8b}}
+    \end{subfigure}
+    \caption{
+          (a) Exclusions from ATLAS $t\bar t$ measurements in the dileptonic final state~\cite{ATLAS:2019ebv,ATLAS:2023gsl,ATLAS:2019hau}.
+          (b) Exclusionary histogram from Ref.~\cite{ATLAS:2023gsl}, where \cgo=0.5, \cto=4.5.\label{fig:ttll}
+        The lower inset shows the difference between data, SM~\cite{Alioli:2010xd,Bellm:2015jjp} and SM+BSM, in terms of the standard deviation of the data.}
+\end{figure}
+
+\begin{figure}[tbp]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[height=5.5cm,keepaspectratio]{Figures/cG_0_ct_0/heatmap_histo_pairs/ATLAS_13_TTHAD/ATLAS_13_TTHADOverlay.pdf}
+        \caption{\label{fig:9a}}
+    \end{subfigure}%
+    \hfill
+    % \hspace{-0.05\textwidth}%  <-- negative space to pull them closer
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \raisebox{0.2cm}{
+        \includegraphics[height=5.5cm,keepaspectratio]{Figures/cG_0_ct_0/heatmap_histo_pairs/ATLAS_13_TTHAD/d56-x01-y01.pdf}
+        }
+        \caption{\label{fig:9b}}
+    \end{subfigure}
+    \caption{
+          (a) Exclusions from ATLAS $t\bar t$ measurements in the all-hadronic final state~\cite{ATLAS:2018orx,ATLAS:2020ccu,ATLAS:2022mlu}.
+          (b) Exclusionary histogram from Ref.~\cite{ATLAS:2020ccu}, where \cgo=0.6, \cto=6.0.\label{fig:tthh}
+        The lower inset shows the difference between data, SM~\cite{Frixione:2007vw,Sjostrand:2014zea} and SM+BSM, in terms of the standard deviation of the data.}
+\end{figure}
+
+Finally, and less expectedly, there are contributions from vector boson associated production with jets. These
+arise from the radiative production of an ALP from a gluon line in $W,Z$ or $\gamma$ plus jets production. Due to the
+overlapping final states, $W$+jets contributes to the pool already shown in Fig.~\ref{fig:cmstl}. Although the QCD background for
+$\gamma$+jets is large, this final state does provide some sensitivity, as shown in Fig~\ref{fig:gamexc}. The signal cross section for this process is smaller than other signal processes considered, leading some noise in the exclusions from limited statistics. The effect of the ALP in this process can be seen in Fig.~\ref{fig:gamhist}, where ALP radiation from an initial state gluon leads to a hardening of the jet \pt spectrum, which is less consistent with data than the SM prediction from Ref.~\cite{Chen:2019zmr}. More sensitivity comes from $Z$+jets, as shown in
+Fig.~\ref{fig:zexc} for the example of CMS 13~TeV data. As can be seen in Fig.~\ref{fig:zhist}, this comes from
+an enhancement in the (precisely measured) $Z$ production cross section at high $Z$ \pt, which is inconsistent with the data.
+
+\begin{figure}[tbp]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[height=5.5cm,keepaspectratio]{Figures/cG_0_ct_0/heatmap_histo_pairs/ATLAS_13_GAMMA/ATLAS_13_GAMMAOverlay.pdf}
+        \caption{\label{fig:gamexc}}
+    \end{subfigure}%
+    \hfill
+    % \hspace{-0.05\textwidth}%  <-- negative space to pull them closer
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \raisebox{0.2cm}{
+        \includegraphics[height=5.5cm,keepaspectratio]{Figures/cG_0_ct_0/heatmap_histo_pairs/ATLAS_13_GAMMA/d02-x01-y01.pdf}
+        }
+        \caption{\label{fig:gamhist}}
+    \end{subfigure}
+    \caption{
+          (a) Exclusions from ATLAS measurements in final states with an isolated photon and jets~\cite{ATLAS:2017xqp,ATLAS:2024vqf,ATLAS:2019iaa}.
+          (b) Exclusionary histogram from Ref.~\cite{ATLAS:2017xqp}, where \cgo=0.6, \cto=1.5.
+        The lower inset shows the difference between data, SM~\cite{Chen:2019zmr} and SM+BSM, in terms of the standard deviation of the data.}
+\end{figure}
+
+\begin{figure}[tbp]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[height=5.5cm,keepaspectratio]{Figures/cG_0_ct_0/heatmap_histo_pairs/CMS_13_LLJET/CMS_13_LLJETOverlay.pdf}
+        \caption{\label{fig:zexc}}
+    \end{subfigure}%
+    \hfill
+    % \hspace{-0.05\textwidth}%  <-- negative space to pull them closer
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \raisebox{0.2cm}{
+        \includegraphics[height=5.5cm,keepaspectratio]{Figures/cG_0_ct_0/heatmap_histo_pairs/CMS_13_LLJET/d17-x01-y01.pdf}
+        }
+        \caption{\label{fig:zhist}}
+    \end{subfigure}
+    \caption{
+          (a) Exclusions from CMS measurements in the dilepton+jets final state~\cite{CMS:2018mdf,CMS:2019raw,CMS:2021wfx,CMS:2022ubq}.
+          (b) Exclusionary histogram from Ref.~\cite{CMS:2022ubq}, where \cgo=0.6, \cto=7.5.
+        The lower inset shows the difference between data, SM~\cite{Monni:2019whf,Monni:2020nks} and SM+BSM, in terms of the standard deviation of the data.}
+\end{figure}
+
+\subsection{Impact of virtual ALP exchange alone}
+
+Since much of the above sensitivity comes from processes in which the ALP is in the final state, the results rely on the assumption
+that the ALP, or its decay products, are invisible, and are thus manifest as $\ETmiss$.
+Should the ALP in fact decay in the detector, other signatures, possibly including displaced vertices, would come into play.
+This could increase or reduce the sensitivity, in a rather model-dependent fashion.
+To explore the maximal adverse impact of this model dependence on the sensitivity, in
+Fig.~\ref{fig:contur_top3} we show the exclusion in the \cto-\cgo plane when ALP production diagrams are switched off, and thus the 
+sensitivity comes only from processes in which a virtual ALP is a mediator in the diagram.
+This represents the weakest possible constraint, based on the assumption that ALP production itself provides no contribution.
+
+\begin{figure}[tbp]
+   \centering
+
+   \begin{subfigure}[t]{0.65\linewidth}
+        \includegraphics[width=\linewidth]{Figures/cG_0_ct_0_axjj_axtt_only/combinedOverlay_CLs.pdf}
+        \caption{\label{fig:contur_top3a}}
+    \end{subfigure}
+
+    \begin{subfigure}[t]{0.53\linewidth}
+        \hspace{-1.0cm}
+        \includegraphics[width=\linewidth]{Figures/cG_0_ct_0_axjj_axtt_only/dominantPools.pdf}
+        \caption{\label{fig:contur_top3b}}
+    \end{subfigure}
+   
+   \caption{Exclusions in the \cgo - \cto parameter space using \contur, from $t\bar{t}$ and dijet diagrams mediated by a virtual ALP, i.e.\ we exclude signal processes with ALPs in the final state. Again we assume  $\Lambda=10$~TeV, and the legend of most exclusionary analyses is as in Fig.~\ref{fig:contur_top1}.}
+   \label{fig:contur_top3}
+\end{figure}
+
+Comparing to Fig.~\ref{fig:contur_top2}, we see that the limits are weakened, particularly along the $\cto = 0$ and $\cgo = 0$ axes,
+where the $|\cto|$ limit moves from around 7 to around 10, and the $|\cgo|$ limit moves from around 0.3 to around 0.5.
+

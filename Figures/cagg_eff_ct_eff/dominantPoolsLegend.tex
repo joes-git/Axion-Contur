@@ -1,0 +1,26 @@
+\DeclareRobustCommand{\swatch}[1]{\tikz[baseline=-0.6ex]\node[fill=#1,shape=rectangle,draw=black,thick,minimum width=5mm,rounded corners=0.5pt](){};}
+%\newcommand{\MET}{\ensuremath{E_T^{\rm miss}}}
+
+% color definitions
+\definecolor{blue}{HTML}{0000FF}
+\definecolor{yellow}{HTML}{FFFF00}
+\definecolor{black}{HTML}{000000}
+\definecolor{saddlebrown}{HTML}{8B4513}
+\definecolor{green}{HTML}{008000}
+\definecolor{skyblue}{HTML}{87CEEB}
+\definecolor{turquoise}{HTML}{40E0D0}
+\definecolor{silver}{HTML}{C0C0C0}
+
+    % pool-name legend
+    % Citations are given for any analysis that gives the highest exclusion for any dominant pool anywhere in the plot. Note that if there is no citation, it means that the exclusion for that pool never got above your CLS cut of 0.68)
+    \begin{tabular}{lll}
+        \swatch{blue}~$\ell$+\MET{}+jet \cite{CMS:2021vhb,ATLAS:2017cez,ATLAS:2019hxz,ATLAS:2015mip,ATLAS:2017luz,ATLAS:2022xfj,ATLAS:2017irc,CMS:2016oae,CMS:2018tdx,CMS:2018htd,ATLAS:2015lsn} & 
+        \swatch{yellow}~$\gamma$ \cite{ATLAS:2017xqp,ATLAS:2024vqf,ATLAS:2019iaa} & 
+        \swatch{saddlebrown}~hadronic $t\bar{t}$ \cite{ATLAS:2018orx,ATLAS:2020ccu,CMS:2019fak,ATLAS:2022mlu,CMS:2019eih} \\
+        \swatch{green}~\MET{}+jet \cite{ATLAS:2017txd,ATLAS:2024vqf} & 
+        \swatch{skyblue}~$\ell_1\ell_2$+\MET{} \cite{CMS:2022woe,CMS:2020mxy} & 
+        \swatch{turquoise}~$\ell_1\ell_2$+\MET{}+jet \cite{ATLAS:2023gsl,ATLAS:2019hau,ATLAS:2019ebv} \\
+        \swatch{silver}~jets \cite{ATLAS:2015xtc,ATLAS:2017ble} &
+        \swatch{orange}~$\ell^+\ell^-$+jet \cite{ATLAS:2017nei,ATLAS:2019ebv,ATLAS:2024tnr,ATLAS:2020juj}
+    \end{tabular}
+

@@ -1,0 +1,57 @@
+%\newpage
+\section{Loop functions}
+\label{sec:appendix}
+Here we list the loop functions used in Sec.\ \ref{sec:aVV}, following the conventions in \cite{Bonilla:2021ufe}.
+The function $B_1$, that enters the effective couplings $\cgeff$, Eq.\ (\ref{eq:cagg_1L}), and $c_{a\gamma\gamma}^{\rm eff}$, Eq.\ (\ref{eq:cagammagamma_1L}), is given by \cite{Bauer:2017ris}:
+\begin{flalign}
+    B_1 (\tau) = 1 - \tau f^2 (\tau) \,, \qquad \mbox{with } f (\tau) =  \begin{cases} \arcsin \frac{1}{\sqrt{\tau}} & \mbox{for } \tau \ge 1 \\ \frac{\pi}{2} + \frac{i}{2} \ln{\frac{1 + \sqrt{1 - \tau}}{1- \sqrt{1 - \tau}}} & \mbox{for } \tau < 1 \end{cases}\,
+\label{eq:B1}
+\end{flalign}
+The functions $A^{\text{t}}$, $B^{\text{t}}$ and $C^{\text{t}}$ in $c_{a\gamma Z}^{\rm eff}$ (Eq.\ (\ref{eq:cagammaZ_1L})), $c_{aZZ}^{\rm eff}$ (Eq.\ (\ref{eq:caZZ_1L})) and $c_{aWW}^{\rm eff}$ (Eq.\ (\ref{eq:caWW_1L})), respectively, can be obtained from the general expressions for $A^{\text{f}}$, $B^{\text{f}}$ and $C^{\text{f}}$ for $Q_\text{f} = \frac{2}{3}$, $N_C = 3$ 
+and $T_{3,f} = \frac{1}{2}$:
+\begin{flalign}
+A^{\text{f}}= 
+ Q_\text{f} N_C \left\{ 2 Q_\text{f} s_w^2 + \frac{4 \left( T_{3,\text{f}} - 2 Q_\text{f} s_w^2 \right) m_\text{f}^2}{p^2 - M_Z^2} \left(f\left( \frac{4 m_\text{f}^2}{p^2} \right)^2 - f\left( \frac{4 m_\text{f}^2}{M_Z^2} \right)^2  \right) \right\} 
+ \label{eq:Af}
+\end{flalign}
+with the function $f$ as defined in Eq.\ (\ref{eq:B1}).
+\begin{equation}
+\begin{aligned}
+B^{\text{f}}=&
+    - N_C \Bigg\{ Q_\mf^2 s_w^4 +  T^2_{3,f} \frac{2 m_\text{f}^2}{(4 M_Z^2 - p^2)} \left( \mathcal{DB} (p^2 , m_\mf , m_\mf ) - \mathcal{DB} (M_Z^2 , m_\mf , m_\mf )  \right) + \\
+    & + \frac{2 m_\text{f}^2}{(4 M_Z^2 - p^2)} \left[M_Z^2 (T_{3,\mf} - 2 Q_\mf s_w^2)^2 + p^2 Q_\mf s_w^2 (T_{3,\mf} -  Q_\mf s_w^2) \right] \mathcal{C}\left(M_Z^2,M_Z^2,p^2,m_\text{f},m_\text{f},m_\text{f} \right) \Bigg\} \,
+    \label{eq:Bf}
+\end{aligned}\end{equation}
+\begin{equation}
+\begin{aligned}
+C^{\text{f}} = 
+ &   - N_C \Bigg\{ \frac{m_\text{f}^2}{4 (4M_W^2-p^2)}\left(  \frac{m_\text{f}^2-m_\text{f'}^2}{M_W^2} - 1 \right) \log \left( \frac{m_\text{f}^2}{m_\text{f'}^2} \right) \\
+    &+ \frac{ m_\text{f}^2}{2(4M_W^2 - p^2)} \left( \mathcal{DB} (p^2 , m_\mf , m_\mf ) -  \mathcal{DB} (M_W^2 , m_\mf , m_\mfp ) \right) \\
+    & + \frac{m_\text{f}^2 (M_W^2 - m_\text{f}^2 + m_\text{f'}^2)}{2(4M_W^2 - p^2)}  \mathcal{C}\left(M_W^2,M_W^2,p^2,m_\text{f},m_\text{f'},m_\text{f} \right) \Bigg\}\,.  
+    \label{eq:Cf}
+\end{aligned}\end{equation}
+ The disc function $\mathcal{DB}$ is defined as
+ \begin{equation} \label{functionDB}
+\mathcal{DB} (p^2 , m_1 , m_2 ) \equiv \frac{ \sqrt{\rho(p^2,m_1^2,m_2^2)}}{p^2} \log \left( \frac{m_1^2 + m_2^2 - p^2 + \sqrt{\rho(p^2,m_1^2,m_2^2)}}{2 m_1 m_2} \right) \,,
+\end{equation}
+where $\rho$ denotes the K\"{a}ll\'en function
+\begin{equation}\label{functionrho}
+\rho(a,b,c) \equiv a^4 + b^4 +c^4 -2 a^2 b^2 - 2 b^2 c^2 - 2 c^2 a^2\,.
+\end{equation} 
+$\mathcal{C}(q_1^2 , q_2^2 , p^2 , m_1 , m_2 , m_3)$ is the $\text{C}_0$ Passarino-Veltman function~\cite{Passarino:1978jh}, defined as
+\begin{equation}
+\begin{aligned}\label{functionC}
+& \mathcal{C} (q_1^2 , q_2^2 , p^2 , m_1 , m_2 , m_3) \equiv \\
+& \int_0^1 \text{d}x \int_0^x \text{d}y \frac{1}{(x-y)y q_1^2 - (x-y) (x-1) q_2^2 -y (x-1) p^2 -y m_1^2 - (x-y) m_2^2 + (x-1) m_3^2}.
+ \end{aligned} 
+\end{equation}
+Finally, the loop function  $A_{1/2}^a(\tau)$ defined in Sec.~\ref{sec:models} is given by
+\begin{equation}
+A_{1/2}^a(\tau) = \frac{2}{\tau} f(\tau), \quad 
+f(\tau) = 
+\begin{cases}
+\arcsin^2\left( \sqrt{1/\tau} \right), & \tau \geq 1, \\
+-\frac{1}{4} \left[ \log\left( \frac{1 + \sqrt{1 - \tau}}{1 - \sqrt{1 - \tau}} \right) - i\pi \right]^2, & \tau < 1.
+\end{cases}
+\label{eq:A12}
+\end{equation}

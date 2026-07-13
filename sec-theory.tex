@@ -1,0 +1,217 @@
+
+\section{Theoretical framework}
+\label{sec:theory}
+Axion-like particles (ALPs) are pseudo-Nambu–Goldstone bosons associated with the spontaneous breaking of approximate global symmetries. 
+As pseudoscalars, ALPs are CP-odd, and their couplings are constrained by a shift symmetry,
+\( a \to a + C \), where \( C \) is a constant. This symmetry suppresses or forbids certain interactions, particularly those involving explicit mass terms or scalar potentials.
+
+We consider scenarios in which the ALP is associated with a high symmetry-breaking scale \( f_a \gg v \), where \( v \) is the electroweak scale. 
+In this regime, the ALP interactions can be systematically described using an effective field theory (EFT) expansion, organised in powers of \( 1/f_a \).
+
+The goal of this study is to investigate the couplings of ALPs to the top quark and to gluons. Focusing on the top quark is motivated by the 
+fact that ALP–fermion interactions, when rewritten using the equations of motion, are proportional to the fermion mass. As a result, couplings 
+to heavier fermions are expected to dominate, with the top quark playing a central role. Moreover, a preferential coupling to gluons would be expected if the origin of the ALP is tied to an ultraviolet theory with couplings to the SM strong sector.
+
+
+Focusing on couplings to third-generation quarks, the leading interactions take the form
+\begin{equation}
+\label{eq:top_coupling_su2}
+\mathcal{L} = \frac{\partial_\mu a}{f_a} \left( 
+c_{Q_3}  \bar{Q}^3_L \gamma^\mu Q^3_L + 
+c_{t_R} \bar{t}_R \gamma^\mu t_R + 
+c_{b_R} \bar{b}_R \gamma^\mu b_R 
+\right) ,
+\end{equation}
+where \( Q^3_L = (t_L, b_L)^T \) is the third-generation left-handed quark doublet, and \( c_{Q_3} \), \( c_{t_R} \), and \( c_{b_R} \) are model-dependent Wilson coefficients.
+%{\bf Redefine c and bar c to agree with the exp plots}
+The couplings in Eq.~\eqref{eq:top_coupling_su2} are flavour-diagonal and respect the SU(2)\(_L\) gauge structure of the SM. In this work, we assume that the ALP does not mediate new sources of flavour violation\footnote{For studies exploring ALPs with non-trivial flavour structure, see Refs.~\cite{Bonilla:2022qgm,Carmona:2022jid,Carmona:2021seb,Chala:2020wvs,Bauer:2019gfk,Bauer:2021mvw,Alda:2024cxn}.}. Specifically, we consider the following axial-vector interaction between the ALP and the top quark,
+\begin{equation}
+\label{eq:top_coupling}
+\mathcal{L} = 
+  \cto \,  \frac{\partial_\mu a}{2 f_a} \,  (\bar t \gamma^\mu \gamma^5 t) \ ,
+\end{equation}
+where \( \cto = c_{t_{R}} - c_{Q_{3}} \) and \( t = (t_L, t_R)^T \). The superscript ``0'' denotes the tree-level value of the coupling, distinguishing it from loop-induced contributions that will be discussed later.
+
+Using the equations of motion, this operator can be rewritten as a pseudoscalar coupling:
+\begin{equation}
+\mathcal{L} = 
+-i \, \cto \,  \frac{m_t a}{f_a} \,  (\bar t  \gamma^5 t) \ ,
+\end{equation}
+which explicitly exhibits the proportionality to the top mass \( m_t \). This mass dependence reflects a generic feature of ALP couplings to fermions, implying a hierarchical structure aligned with the fermion mass spectrum. The top quark, being the heaviest SM fermion, is thus expected to have the strongest coupling, providing strong motivation for focusing on this interaction.
+Strictly speaking, the use of the equations of motion also induces a gluonic term via the
+axial anomaly,
+\begin{equation}
+\partial_\mu J_5^\mu = 2 i m \bar q \gamma^5 q + \frac{\alpha_s}{4\pi} G \tilde G + \ldots \, .
+\end{equation}
+This additional contribution can be absorbed into the coefficient of the gluon operator in
+Eq.~(\ref{eq:Lgauge_unbroken}). In practice, its effect is included consistently in our analysis through the loop 
+functions, see in particular Eq.~(\ref{eq:cgctsimple}) and the definition of $B_1$ in App.~A.
+
+ALP couplings to SM gauge bosons also appear at leading order in the EFT expansion. In the unbroken phase, these are described by the dimension-5 operators:
+\begin{equation}
+\label{eq:Lgauge_unbroken}
+\mathcal{L} =  - \frac{a}{f_a} \left( \cgo \, G_{\mu\nu} \tilde{G}^{\mu\nu} + c_{\tilde{W}}^0 \, W^I_{\mu\nu} \tilde{W}^{I,\mu\nu} + c_{\tilde{B}}^0 \, B_{\mu\nu} \tilde{B}^{\mu\nu} \right) \ ,
+\end{equation}
+where an implicit sum over colour indices is understood in the gluon term.
+
+After electroweak symmetry breaking (EWSB), these interactions translate into couplings to the mass eigenstates of the gauge bosons:
+\begin{align}
+\label{eq:Lgauge_broken}
+\mathcal{L} = - \frac{a}{f_a} \Big(
+& c_{agg} \, G_{\mu\nu} \tilde{G}^{\mu\nu}
++ c_{aWW} \, W_{\mu\nu} \tilde{W}^{\mu\nu}
++ c_{aZZ} \, Z_{\mu\nu} \tilde{Z}^{\mu\nu} \nonumber \\
+&+ c_{a\gamma Z} \, F_{\mu\nu} \tilde{Z}^{\mu\nu}
++ c_{a\gamma\gamma} \, F_{\mu\nu} \tilde{F}^{\mu\nu}
+\Big) \ ,
+\end{align}
+where, at tree level, the coefficients are related to the unbroken-phase parameters by\footnote{Note that the couplings \( g_{aXX} \) used in Ref.~\cite{Bonilla:2021ufe} are related to those in Eq.~\eqref{eq:caXX} by, 
+$c_{aXX} = \frac{f_a}{4} \, g_{aXX}$}
+\begin{align}
+c_{agg} &= \cgo, \\
+c_{aWW} &= c_{\tilde{W}}^0, \\
+c_{a\gamma\gamma} &= s_w^2 \, c_{\tilde{W}}^0 + c_w^2 \, c_{\tilde{B}}^0, \\
+c_{aZZ} &= c_w^2 \, c_{\tilde{W}}^0 + s_w^2 \, c_{\tilde{B}}^0, \\
+c_{a\gamma Z} &= 2 s_w c_w \, (c_{\tilde{W}}^0 - c_{\tilde{B}}^0),
+\label{eq:caXX}
+\end{align}
+with \( s_w = \sin\theta_W \) and \( c_w = \cos\theta_W \).
+
+\begin{figure}[t!]
+    \centering
+    \includegraphics[scale=1]{Figures/aVV_1L.pdf}
+    \includegraphics[scale=1]{Figures/att_1L.pdf}
+    \caption{Loop-induced ALP interactions: (a) anomalous coupling to gauge bosons via a top loop, (b) induced ALP--top coupling from the gluon coupling}
+    \label{fig:alp-loops}
+\end{figure}
+
+Throughout this work, we focus on the simplified scenario in which all ALP couplings to SM fields other than the top quark and the gluon are set to zero at tree level. This minimal setup allows us to isolate and quantify the impact of the \( a t \bar{t} \) and \( a gg \) couplings on LHC observables, while taking into account loop-induced effects on the remaining interactions.
+
+These loop-induced couplings arise from diagrams involving the top quark and gluons, as illustrated in Fig.~\ref{fig:alp-loops}, where both the ALP–gauge boson vertex and the ALP–top vertex, or to any other fermion, can be generated radiatively.
+
+
+\subsection{ALP couplings to vector bosons}
+\label{sec:aVV}
+
+Although only two ALP couplings are taken to be non-zero at tree level—\( \cto \) to the top quark and \( \cgo \) to gluons—radiative corrections generate additional effective interactions with electroweak gauge bosons. These loop-induced contributions have been computed explicitly in Ref.~\cite{Bonilla:2021ufe}.
+
+%{\bf clarify what p is}
+In particular, the axial ALP–top coupling \( \cto \) induces one-loop corrections to the ALP– gauge boson couplings in Eq.~\eqref{eq:Lgauge_broken}, modifying the tree-level relations in Eq.~\eqref{eq:caXX}. When only \( \cto \) and \( \cgo \) are non-zero at tree level, the effective couplings become
+\begin{align}
+    \cgeff &= \cgo - \frac{\alpha_s}{8 \pi} \cto \, B_1 \left( \frac{4 m_t^2}{p^2} \right), \label{eq:cagg_1L}\\
+    c_{a\gamma\gamma}^{\rm eff} &= -\frac{\alpha_{\rm em}}{3 \pi} \cto \, B_1 \left( \frac{4 m_t^2}{p^2} \right), \label{eq:cagammagamma_1L}\\
+    c_{a\gamma Z}^{\rm eff} &= \frac{\alpha_{\rm em}}{4 \pi c_w s_w} \cto \, A^t(p^2), \label{eq:cagammaZ_1L} \\
+    c_{aZZ}^{\rm eff} &= \frac{\alpha_{\rm em}}{4 \pi c_w^2 s_w^2} \cto \, B^t(p^2), \label{eq:caZZ_1L} \\
+    c_{aWW}^{\rm eff} &= \frac{\alpha_{\rm em}}{4 \pi s_w^2} \cto \, C^t(p^2). \label{eq:caWW_1L}
+\end{align}
+Here $p$ denotes the 4-momentum of the ALP and $\sqrt{p^2}$ can be interpreted as the energy it carries~\cite{Bonilla:2021ufe}.
+The loop functions $B_1$, $A^{\text{t}}$, $B^{\text{t}}$ and $C^{\text{t}}$ are given in App.~\ref{sec:appendix} in Eq.\ (\ref{eq:B1}), (\ref{eq:Af}), (\ref{eq:Bf}) and (\ref{eq:Cf}), respectively. 
+In the high-energy limit \( p^2 \gg m_t^2, M_Z^2, M_W^2 \), the loop functions approach constant values: \( B_1(4 m_t^2/p^2) \to 1 \), \( A^t(p^2) \to \frac{8}{3} s_w^2 \), \( B^t(p^2) \to -\frac{4}{3} s_w^4 \), and \( C^t(p^2) \to 0 \), yielding simplified expressions\footnote{In the UFO model implementation\cite{Brivio:2017ije}, 
+these effective electroweak couplings can be mimicked at high energy by setting \( c_{\tilde{B}} = - \frac{\alpha_{\rm em}}{3 \pi c_w^2} \cto \) and \( c_{\tilde{W}} = 0 \).},
+\begin{align}
+    \cgeff &= \cgo - \frac{\alpha_s}{8 \pi} \cto \label{eq:cgctsimple} \\
+    c_{a\gamma\gamma}^{\rm eff} &= - \frac{\alpha_{\rm em}}{3 \pi} \cto \label{eq:ggctsimple} \\
+    c_{a\gamma Z}^{\rm eff} &= \frac{2 \alpha_{\rm em} s_w}{3 \pi c_w} \cto \label{eq:gzctsimple} \\
+    c_{aZZ}^{\rm eff} &= - \frac{\alpha_{\rm em} s_w^2}{3 \pi c_w^2} \cto \label{eq:zzctsimple} \\
+    c_{aWW}^{\rm eff} &= 0 .\label{eq:wwctsimple}
+\end{align}
+These radiative corrections arise from triangle diagrams with the ALP and two gauge bosons connected via a top-quark loop, as shown in the left panel of Fig.~\ref{fig:alp-loops}.
+
+
+\subsection{ALP couplings to fermions}
+\label{sec:alpfermions}
+
+To assess the physical impact of ALP–fermion interactions at one-loop, it is essential to consider the renormalised, effective 
+coupling \( c_f^{\text{eff}} \), which includes not only the tree-level contribution \( c_f \), but also radiative corrections. 
+These arise from QED and QCD effects, as well as from loop-induced mixing with other fermionic and bosonic ALP couplings.
+
+The complete expression for \( c_f^{\text{eff}} \), valid for an off-shell ALP and on-shell external fermions, is given by \cite{Bonilla:2021ufe}:
+\begin{align}
+\frac{c^{\text{eff}}_f}{f_a} &= \frac{c_f}{f_a} \left\{ 1 + \frac{\alpha_{\text{em}}}{2\pi} D_{c_f} + \frac{\alpha_s}{3\pi} D_{c_f}^g \right\} 
++ \frac{\alpha_{\text{em}}}{2\pi f_a} \left\{ c_{f'} D_{c_{f'}} + \sum_\psi c_\psi D_{c_\psi}^{\text{mix}} \right\} \nonumber \\
+&\quad + \frac{\alpha_{\text{em}}}{2\pi} \left\{ g_{a\gamma\gamma} D_{\gamma\gamma} + g_{a\gamma Z} D_{\gamma Z} + g_{aZZ} D_{ZZ} + g_{aWW} D_{WW} \right\}
++ \frac{\alpha_s}{3\pi} \left\{ g_{agg} D_{gg} \right\}.
+\label{eq:ceff}
+\end{align}
+
+The first term captures wave-function and vertex corrections proportional to the tree-level coefficient \( c_f \), while the second term accounts for mixing with other fermionic ALP couplings \( c_{f'} \). The third and fourth terms encode bosonic loop contributions arising from anomalous ALP–gauge interactions with photons, \( Z \), \( W \) bosons, and gluons. The loop functions \( D_i \) contain the full momentum dependence and finite parts of the one-loop integrals, and are given in \cite{Bonilla:2021ufe}.
+
+Importantly, this expression shows that even when a tree-level coupling vanishes (\( c_f = 0 \)), a non-zero effective coupling can arise at low energies via radiative mixing with other sectors. 
+The loop correction to the ALP-top coupling induced by $\cgo$, encoded in the function \( D_{gg} \) in Eq.~\eqref{eq:ceff}, is given by the expression:
+\begin{equation}
+\cteff = \cto + \frac{4\alpha_s}{3 \pi} \left[ 3 \log \left( \frac{\Lambda^2}{m_t^2} \right) - 4 - \frac{2 \pi^2}{3} - \frac{1}{2} \left( \log \left( \frac{m_t^2}{p^2} \right) + i \pi \right)^2 \right] \cgo
+\label{eq:cteff}
+\end{equation}
+where \( \Lambda \) denotes the ultraviolet cutoff of the EFT. This correction depends logarithmically on the scale separation between the UV and the top mass, and also on the kinematic regime of the events used to constrain the coupling.
+
+The corresponding loop diagram, in which the ALP couples to two gluons which in turn generate an ALP–top effective vertex, is shown on the right panel of Fig.~\ref{fig:alp-loops}.
+%
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/cf_cG_p.pdf}
+    \caption{Coefficient multiplying \(\cgo\) for $\cteff$ in Eq.~\eqref{eq:cteff}, for $\cfeff$, $f = u,d,c,s$ in Eq.~\eqref{eq:ceff_highE} and for $\cbeff$ in Eq.~\eqref{eq:ceff_b_highE}, for \(\Lambda = 10\)~TeV as a function of the ALP energy $E = \sqrt{p^2}$.}
+    \label{fig:pref_cgo}
+\end{figure}
+%
+The blue line labeled $c_t$ in Fig.~\ref{fig:pref_cgo} shows the coefficient multiplying \(\cgo\) in Eq.~\eqref{eq:cteff} as a function of the ALP energy $\sqrt{p^2}$, fixing the cutoff to \(\Lambda = 10\)~TeV. In the relevant energy range, this prefactor varies between approximately 0.4 and 0.7. 
+
+For instance, at $\sqrt{p^2} = 1$~TeV we obtain:
+\begin{equation}
+\cteff \simeq \cto + 0.6\, \cgo.
+\label{eq:ctcgsimple}
+\end{equation}
+
+In the high-energy limit and assuming \(c_f^0 \ll \cto, \cgo\), ALP couplings to light fermions also receive significant loop-induced contributions. 
+These include a term proportional to \(\cgo\), similar to Eq.~\eqref{eq:cteff}, but with the top quark mass replaced by the corresponding 
+light fermion mass. Additionally, mixing effects—parameterized by \(D_{c_\psi}^{\text{mix}}\) in Eq.~\eqref{eq:ceff}—lead to terms proportional to \(\cto\).
+
+For light quarks \(f = u, d, c, s\), the effective coupling takes the form~\cite{Bonilla:2021ufe}:
+\begin{align}
+\frac{c_f^{\text{eff}}}{f_a} &= \frac{4\alpha_s}{3 \pi f_a} \left[ 3 \log \left( \frac{\Lambda^2}{m_f^2} \right) - 4 - \frac{2 \pi^2}{3} - \frac{1}{2} \left( \log \left( \frac{m_f^2}{p^2} \right) + i \pi \right)^2 \right] \cgo \nonumber \\ 
+&\quad - \frac{ \alpha_{\text{em}}}{2\pi f_a} \frac{3 T_{3,f} m_t^2}{2 s_w^2 M_W^2} \left[ \log\left( \frac{\Lambda^2}{p^2} \right) + 2 + i \pi \right] \cto.
+\label{eq:ceff_highE}
+\end{align}
+
+For \(f = b\), an additional contribution from charged current interactions arises via \(D_{c_f'}\), leading to~\cite{Bonilla:2021ufe}:
+\begin{align}
+\frac{c_b^{\text{eff}}}{f_a} &= \frac{4\alpha_s}{3 \pi f_a} \left[ 3 \log \left( \frac{\Lambda^2}{m_b^2} \right) - 4 - \frac{2 \pi^2}{3} - \frac{1}{2} \left( \log \left( \frac{m_b^2}{p^2} \right) + i \pi \right)^2 \right] \cgo \nonumber \\ 
+&\quad - \frac{ \alpha_{\text{em}}}{2\pi f_a} \frac{m_t^2}{8 s_w^2 M_W^2} \left[ -5\log\left( \frac{\Lambda^2}{p^2} \right)+\log\left( \frac{M_W^2}{p^2} \right) - \frac{17}{2} - 4 i\pi \right] \cto.
+\label{eq:ceff_b_highE}
+\end{align}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/cf_ct_p.pdf}
+    \caption{Coefficient multiplying \(\cto\) in Eq.~\eqref{eq:ceff_highE} and Eq.~\eqref{eq:ceff_b_highE}, for \(\Lambda = 10\)~TeV and various values of the ALP energy $E = \sqrt{p^2}$.}
+    \label{fig:pref_cto}
+\end{figure}
+
+The prefactors of \(\cgo\) in Eqs.~\eqref{eq:cteff}, \eqref{eq:ceff_highE}, and \eqref{eq:ceff_b_highE} are shown in Fig.~\ref{fig:pref_cgo} as functions 
+of \(\sqrt{p^2}\) for fixed \(\Lambda = 10\)~TeV. 
+It is striking that the prefactors of $\cgo$ in $c_f^{\rm eff}$ are of order one for top, bottom, charm and strange quarks, but of order 10 for up and down quarks. This enhancement originates from the first logarithm in Eq.\ (\ref{eq:ceff_highE}) as the ratio of $\Lambda^2$ to $m_f^2$ becomes large for small masses of the up and down quark. This large logarithm spoils the perturbative expansion in $\alpha_s$, a problem which is commonly addressed by resumming the logarithms, i.e.\ by reorganising the perturbative series $c_{f}^{\rm eff} \sim \sum_{n=0}^{\infty} \left( \alpha_s  \log \left(\tfrac{\Lambda^2}{m_f^2} \right) \right)^n $ to sum up the dominant logarithmic terms to all orders in the coupling, which can be expressed in terms of a geometric series.
+Since in this article we study only the effective ALP-top coupling, for which the prefactor of $\cgo$ is approximately 0.6, cf.\ Eq.\ (\ref{eq:ctcgsimple}), for the given choice of $\sqrt{p^2} = 1$ TeV and $\Lambda = 10$ TeV, the first order assumption is justified. When including effective ALP couplings to up and down quarks as well, a proper resummation of the large logarithms will be crucial. 
+
+The corresponding prefactors of \(\cto\) in Eqs.~\eqref{eq:ceff_highE} and \eqref{eq:ceff_b_highE} are shown in Fig.~\ref{fig:pref_cto}. 
+The mixing contributions due to $\cto$ for the light quarks do not depend on the light quark mass but on their weak isospin, thus the prefactors for $c_u$ and $c_c$ coincide,  
+as well as the prefactors for $c_d$ and $c_s$. The prefactor for $c_b$ differs because of the additional contribution induced by charged currents. 
+Interestingly, the corrections are negative for up-type quarks and positive for down-type quarks.\\
+Although effective ALP couplings to light fermions are induced, their magnitudes remain suppressed by small Yukawa couplings or electroweak mixing angles. 
+In scenarios where \(\cgo = 0\), it has been shown in Ref.~\cite{Esser:2023fdo} that these couplings are sufficiently small that the ALP is effectively 
+collider-stable, escaping the detector and yielding a missing transverse momentum signature. 
+However, when \(\cgo \neq 0\), additional contributions may induce faster ALP decays into SM fermions. While decays to neutrinos retain the missing 
+energy signature, heavier ALPs might decay to hadrons or charged leptons.
+
+However, in many motivated models, the ALP also couples to exotic invisible states, such as dark sector particles, which may dominate the decay 
+width and preserve the missing energy signature. For this reason, we assume in our study that ALPs produced in the final state—and their decay products—are invisible at the detector level.
+
+Nevertheless, we separately evaluate constraints arising from off-shell ALP-mediated processes such as \(pp \to a \to \bar{t}t\) and \(pp \to a \to gg\), which 
+do not rely on missing energy signatures.
+
+% We already estimated that the first term is ${\cal O}(1)\cto$ for $\Lambda$=10 TeV. \FE{That's only true for the top quark, the loop factors
+% depend on the fermion mass $m_f$.} The second term depends strongly on the energy of the event. Assuming $p$ of order  ${\cal O}$(1 TeV),
+% one can neglect the second log and estimate the first log as  ${\cal O}$(2).
+% {\bf Fabian, could you check this analytical estimate? this is based on eqs 4.37, 4.40, 4.48 of my paper, but i am not 100\% sure the notation for $g_{agg}$ there and whether i am not missing something.}
+% \FE{$g_{agg} = \frac{4 C_{\tilde{G}}}{f_a}$, I added the $f_a$ in the equations above.}
+%    {\bf i need a second pair of eyes. Also, pls plug numbers for the second line in 2.18 and provide a numerical estimate.}
+
+

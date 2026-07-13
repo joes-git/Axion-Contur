@@ -1,0 +1,53 @@
+\section{Introduction}
+\label{sec:intro}
+
+Originally motivated by the QCD CP problem~\cite{Peccei:1977hh,Peccei:1977ur,Wilczek:1977pj,Weinberg:1977ma}, axion-like particles (ALPs)
+appear in many extensions of the Standard Model (SM), see Ref.~\cite{Choi:2020rgn} for a recent review and~\cite{AxionLimits} for a 
+public repository showing many of the available constraints on the ALPs parameters from a variety of direct and indirect searches 
+in the field of high-energy physics, nuclear and atomic physics, cosmology and astrophysics.
+
+ALPs can couple to any SM particle and thus lead to novel signatures at colliders over a broad range of masses. 
+Phenomenological studies of the ALP coupling to gluons~\cite{Mimasu:2014nea}, top and vector bosons~\cite{Cheung:2024wve}, 
+diboson pairs~\cite{Jaeckel:2015jla,Brivio:2017ije,Bauer:2017ris,Craig:2018kne},
+top pair~\cite{Esser:2023fdo,Bisal:2025jwv} and di-Higgs~\cite{Esser:2024pnc} using collider probes have shown that sensitivity to ALPs exists at
+colliders, not only through resonant signatures but also via non-resonant production of a light
+ALP~\cite{Gavela:2019cmq,No:2015bsn,Carra:2021ycg}.  
+Such studies motivated several experimental analyses at the LHC~\cite{Alimena:2019zri,CMS:2018erd,ATLAS:2022abz,ATLAS:2023ofo,ATLAS:2023ian,ATLAS:2023zfc,ATLAS:2023etl,ATLAS:2024vpj,CMS:2024ulc}.
+
+On the other hand, there are important gaps, in particular in collider studies of the ALP coupling to gluons.  
+While studies exist for high-mass ALPs~\cite{Arganda:2018cuz}, and expected sensitivities
+have been proposed for example in Ref.~\cite{Haghighat:2020nuh}, both the ALP-gluon coupling for low-mass ALPs,
+and its interplay with the ALP-top coupling, have not been studied in detail with real experimental data.
+This paper aims to cover this gap and to motivate further collider studies in this direction. 
+
+We focus on an ALP that couples predominantly to the top quark and to gluons. Such a coupling structure is well motivated both theoretically 
+and phenomenologically. The top quark, being the heaviest SM fermion, is expected to play a special role in the UV completion of the SM, and its interactions 
+with new pseudoscalars can be naturally enhanced in models with partial compositeness~\cite{Redi:2011zi, Matsedonskyi:2012ym, Pomarol:2012qf}. Simultaneously, 
+ALP couplings to gluons are often generated through anomalies or heavy coloured fermion loops.
+
+We adopt a simplified effective field theory (EFT) approach in which the ALP couples only to the top quark and gluons at tree level. This minimal setup 
+allows us to isolate and study the interplay of these two couplings, which in turn radiatively induce all other effective interactions with SM particles. 
+These loop-induced effects are particularly important for the phenomenology at colliders, where processes such as ALP-mediated top pair or dijet production provide powerful probes.
+
+To do this, we make use of the \texttt{FeynRules}~\cite{Alloul:2013bka} model of Ref.~\cite{Brivio:2017ije}, translated 
+as a UFO~\cite{Degrande:2011ua} and read by \madgraph\cite{Alwall:2014hca}, to simulate ALP production at the LHC in 
+proton-proton collisions at 13~TeV.
+The simulated events are then passed through \rivet~4~\cite{Buckley:2010ar,Bierlich:2024vqo} and analysed with
+\contur~3.1~\cite{Butterworth:2016sqg,Buckley:2021neu,CONTUR:2025yis}.
+This involves injecting the ALP contribution on top of the SM predictions for a wide range
+of LHC measurements, and evaluating the ratio between the likelihood evaluated for the SM alone given the data,
+versus the likelihood for SM+ALP contributions, to obtain expected and actual exclusion contours.
+We derive exclusion limits in the plane of effective ALP couplings, both at tree level and after including 
+loop effects, and study their dependence on the ALP mass and the assumptions about the validity of the EFT. 
+We also explore concrete scenarios in which the ALP arises as a pseudo-Goldstone boson, and demonstrate how 
+collider data can provide insight into the UV structure of the theory, including the presence or absence of anomalous gluonic couplings.
+
+
+The paper is structured as follows. In Sec.~\ref{sec:theory}, we introduce the theoretical framework, 
+including the effective couplings of the ALP to SM fields and their radiative structure. In 
+Sec.~\ref{sec:models}, we discuss model-building motivations and provide an explicit realization within a 
+composite Higgs framework. Sec.~\ref{sec-results} presents our results from the reinterpretation of LHC measurements. 
+In Sec.~\ref{sec:validity}, we examine the domain of validity of the EFT used in the analysis. We conclude in Sec.~\ref{sec:concls} 
+with a discussion of the implications and outlook.
+
+

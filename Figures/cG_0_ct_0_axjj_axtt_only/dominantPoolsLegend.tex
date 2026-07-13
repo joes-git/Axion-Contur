@@ -1,0 +1,26 @@
+\documentclass{article}
+
+\usepackage{tikz}
+
+\DeclareRobustCommand{\swatch}[1]{\tikz[baseline=-0.6ex]\node[fill=#1,shape=rectangle,draw=black,thick,minimum width=5mm,rounded corners=0.5pt](){};}
+\newcommand{\MET}{\ensuremath{E_T^{\rm miss}}}
+
+% color definitions
+\definecolor{black}{HTML}{000000}
+\definecolor{blue}{HTML}{0000FF}
+\definecolor{turquoise}{HTML}{40E0D0}
+\definecolor{saddlebrown}{HTML}{8B4513}
+\definecolor{silver}{HTML}{C0C0C0}
+
+\begin{document}
+    % pool-name legend
+    % Citations are given for any analysis that gives the highest exclusion for any dominant pool anywhere in the plot. Note that if there is no citation, it means that the exclusion for that pool never got above your CLS cut of 0.68)
+    \begin{tabular}{llll}
+        \swatch{black}~Nodata  & 
+        \swatch{blue}~$\ell$+\MET{}+jet \cite{CMS:2018htd,CMS:2021vhb,ATLAS:2015lsn,ATLAS:2015mip,CMS:2016oae,ATLAS:2017luz} & 
+        \swatch{turquoise}~$\ell_1\ell_2$+\MET{}+jet \cite{ATLAS:2023gsl,ATLAS:2019hau,ATLAS:2019ebv} & 
+        \swatch{saddlebrown}~hadronic $t\bar{t}$ \cite{ATLAS:2018orx,ATLAS:2022mlu,ATLAS:2020ccu} \\ 
+        \swatch{silver}~jets \cite{ATLAS:2015xtc,ATLAS:2017ble} & 
+    \end{tabular}
+\bibliography{dominantPoolsLegend}
+\end{document}

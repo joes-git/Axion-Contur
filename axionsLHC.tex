@@ -1,0 +1,173 @@
+\documentclass[a4paper,11pt]{article}
+%\pdfoutput=1 
+\usepackage{rotating}
+\usepackage{jheppub} 
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc} 
+\usepackage{placeins} 
+\usepackage{chngpage}
+\usepackage{amsmath,amsfonts}
+\usepackage{graphicx}
+\usepackage{color}
+\usepackage{xcolor}
+\usepackage{relsize}
+\usepackage{epstopdf}
+\usepackage{hyperref}
+\usepackage{mathrsfs}
+\usepackage{ragged2e}
+\usepackage{amssymb}
+\usepackage{placeins}
+\usepackage[normalem]{ ulem }
+\usepackage{amsthm}
+\usepackage{comment}
+\usepackage{graphics}	
+\usepackage{caption}
+\usepackage{subcaption}
+%\usepackage[compat=1.1.0]{tikz-feynman}
+\usepackage{verbatim}
+\usepackage{arydshln}
+\usepackage{slashed}
+\usepackage{tikz}
+\usepackage{xspace}
+
+% For tables
+%\usepackage[labelfont=bf]{caption}
+\usepackage{tabularx,booktabs}
+\usepackage{multicol}
+\usepackage{array,multirow}
+\usepackage{booktabs}
+\usepackage{colortbl}
+\usepackage{float}
+\usepackage{xspace}
+
+\usepackage{tikz}
+\usepackage[compat=1.1.0]{tikz-feynman}
+
+% HEP software 
+\newcommand{\herwig}{H\protect\scalebox{0.8}{ERWIG}\xspace}
+\newcommand{\rivet}{R\protect\scalebox{0.8}{IVET}\xspace}
+\newcommand{\yoda}{Y\protect\scalebox{0.8}{ODA}\xspace}
+\newcommand{\hepdata}{HEPData\xspace}
+\newcommand{\contur}{\textsc{Contur}\xspace}
+\newcommand{\spey}{\textsc{Spey}\xspace}
+\newcommand{\madgraph}{\textsc{Madgraph5}\xspace}
+
+\newcommand{\cgeff}{\ensuremath{c^{\text{eff}}_{agg}}\xspace}
+\newcommand{\cteff}{\ensuremath{c^{\text{eff}}_{t}}\xspace}
+\newcommand{\cfeff}{\ensuremath{c^{\text{eff}}_{f}}\xspace}
+\newcommand{\cbeff}{\ensuremath{c^{\text{eff}}_{b}}\xspace}
+\newcommand{\cto}{\ensuremath{c_t^0}\xspace}
+\newcommand{\cgo}{\ensuremath{c_{\tilde{G}}^0}\xspace}
+\newcommand{\ttbar}{\ensuremath{t\bar{t}}\xspace}
+\newcommand{\pt}{\ensuremath{p_{\textrm{T}}}\xspace}
+\newcommand{\MET}{\ensuremath{E_T^{\rm miss}}}
+
+% For tables
+\newcommand{\cmrule}{\midrule[0.25mm]}
+\newcommand{\crowcolor}{\rowcolor[rgb]{0.9,0.9,0.9}}
+\newcommand{\ctoprule}{\toprule[0.5mm]}
+\newcommand{\cbottomrule}{\bottomrule[0.5mm]}
+
+\newcommand{\FE}[1]{{\color{olive} \textbf{FE:}  #1}}
+\newcommand{\MM}[1]{{\color{magenta} \textbf{MM:}  #1}}
+
+\renewcommand{\a}{\alpha}
+\renewcommand{\b}{\beta}
+\renewcommand{\d}{\delta}
+\newcommand{\e}{\varepsilon}
+\newcommand{\g}{\gamma}
+\renewcommand{\to}{\rightarrow}
+\newcommand{\tpdf}[2]{\texorpdfstring{#1}{#2}}
+\DeclareMathOperator{\Br}{Br}
+\newcommand{\Lag}{\mathscr{L}}
+\newcommand{\de}{\partial}
+\newcommand{\R}{\mathcal{R}}
+\newcommand{\hc}{\text{h.c.}}
+\newcommand{\st}{s_\theta}
+\newcommand{\ct}{c_\theta}
+\newcommand{\cdt}{c_{2\theta}}
+\newcommand{\sdt}{s_{2\theta}}
+\newcommand{\Bt}{{\tilde{B}}}
+\newcommand{\Wt}{{\tilde{W}}}
+\newcommand{\ETmiss}{E_{\text{T}}^{\text{miss}}}
+\renewcommand{\max}{\mathrm{max}}
+\newcommand{\cl}{\%\,\,  \text{C.L.}}
+\newcommand{\mf}{\text{f}}
+\newcommand{\mfp}{\text{f'}}
+\newcommand{\be}{\begin{equation}}
+\newcommand{\ee}{\end{equation}}
+\makeatletter
+\gdef\@fpheader{}
+\vspace*{0cm}
+\makeatother
+
+\begin{document}
+
+
+\title{Probing the coupling of axions to tops and gluons with LHC measurements}
+
+\author[a]{Jon Butterworth,}
+\author[a]{Matthew Cullingworth,}
+\author[a]{Joseph Egan,} 
+\author[b]{Fabian Esser,}
+\author[c]{Veronica Sanz}
+\author[d]{ and Maria Ubiali}
+\affiliation[a]{Department of Physics \& Astronomy, University College London, London, WC1E 6BT, United Kingdom}
+\affiliation[b]{Institute of Particle and Nuclear Physics (IPNP), Faculty of Mathematics and Physics, Charles University
+Prague, V Holešovičkách 2, 180 00 Praha 8, Czech Republic}
+\affiliation[c]{Instituto de F\'isica Corpuscular (IFIC), Universidad de Valencia-CSIC, E-46980 Valencia, Spain}
+\affiliation[d]{DAMTP, University of Cambridge, Wilberforce Road, Cambridge CB3 0WA, UK }
+
+\emailAdd{J.Butterworth@ucl.ac.uk}
+\emailAdd{joe.egan.23@ucl.ac.uk}
+\emailAdd{esser@ific.uv.es}
+\emailAdd{veronica.sanz@uv.es}
+\emailAdd{M.Ubiali@damtp.cam.ac.uk}
+
+
+\date{\today}% It is always \today, today,
+             %  but any date may be explicitly specified
+
+\abstract{We study axion-like particles (ALPs) whose dominant interactions are with gluons and third-generation quarks, and whose couplings to light Standard Model (SM) particles arise at one loop. These loop-induced effects lead to ALP decays and production channels that can be probed at the LHC, even when tree-level couplings are absent. Using an effective field theory (EFT) description that includes momentum-dependent corrections from radiative effects, we reinterpret a wide range of LHC measurements via the \contur framework to derive model-independent constraints on the ALP parameter space.
+We show that LHC data place meaningful bounds in the plane of effective couplings $\cto/f_a$ and $\cgo/f_a$, and that these limits are sensitive to the  UV origin of the ALP-top and ALP-gluon couplings. We discuss representative scenarios where either \cto or \cgo vanishes at the matching scale, and highlight the role of EFT running and mixing in generating observable signals. We also assess the domain of validity of the EFT approach by comparing the typical momentum transfer $\sqrt{\hat s}$ in sensitive regions to the underlying scale $f_a$.
+Our results demonstrate the power of loop-aware EFT reinterpretation of SM measurements in probing otherwise elusive ALP scenarios. The framework presented here can be readily extended to include couplings to other fermions and to accommodate ALP decay or long-lived signatures.
+}
+
+\keywords{Axion-like particles, top quark,  LHC physics}
+
+\maketitle
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\input{sec-intro}
+%
+\input{sec-theory}
+%
+\input{sec-modelbuilding}
+\input{sec-results}
+%
+\input{sec-validity}
+\input{sec-conclusions}
+
+
+\section*{Acknowledgements}
+
+
+We would like to thank Annie Williams for preliminary studies and discussions.
+The work of V.S. is supported by the Spanish grants  PID2023-148162NB-C21, CNS-2022-135688, and 
+CEX2023-001292-S.
+The work of M.U. is supported by the European Research
+Council under the European Union’s Horizon 2020 research and innovation Programme (grant agreement
+n.950246) and in part by STFC consolidated grant ST/X000664/1. F.E. is supported from Charles University through project PRIMUS/24/SCI/013.
+J.E. is supported by the STFC UCL Centre for Doctoral Training in Data Intensive Science, grant ST/W00674X/1,
+including departmental and industry contributions.
+J.M.B. is supported in part by STFC consolidated grant ST/W00058X/1.
+
+\appendix
+\input{sec-appendix}
+
+\bibliographystyle{JHEP}
+%\bibliography{axionsLHC,Figures/scan_cagg_eff_ct_eff/dominantPoolsLegend}
+\bibliography{axionsLHC}
+
+\end{document}
+
